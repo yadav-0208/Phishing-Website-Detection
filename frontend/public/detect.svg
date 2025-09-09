@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <!-- Shield background gradient -->
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1c" />
+      <stop offset="100%" stop-color="#1a1a2e" />
+    </linearGradient>
+
+    <!-- Lock gradient -->
+    <linearGradient id="lockGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9F" />
+      <stop offset="100%" stop-color="#00B386" />
+    </linearGradient>
+  </defs>
+
+  <!-- Shield shape -->
+  <path d="M128 8L224 48V128C224 192 160 240 128 248C96 240 32 192 32 128V48L128 8Z" fill="url(#shieldGradient)" stroke="#00FF9F" stroke-width="2" />
+
+  <!-- Lock body -->
+  <rect x="96" y="110" width="64" height="64" rx="8" fill="url(#lockGradient)" />
+
+  <!-- Lock shackle -->
+  <path d="M112 110V98C112 86 120 80 128 80C136 80 144 86 144 98V110" fill="none" stroke="#00FF9F" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Digital signal line -->
+  <line x1="128" y1="174" x2="128" y2="248" stroke="#00FF9F" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.5"/>
+
+  <!-- Matrix-style subtle lines -->
+  <line x1="60" y1="60" x2="196" y2="60" stroke="#00FF9F" stroke-opacity="0.05" />
+  <line x1="60" y1="100" x2="196" y2="100" stroke="#00FF9F" stroke-opacity="0.05" />
+  <line x1="60" y1="140" x2="196" y2="140" stroke="#00FF9F" stroke-opacity="0.05" />
+</svg>
